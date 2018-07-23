@@ -11,32 +11,63 @@ A user opens the app. They immediately come to the homepage, which is an at-a-gl
 A calendar API will be used to power the calendar-view of assignments. 
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
-​
+Home View
+Addition View
+Detail View (sticker)
+Detail View (calendar)
+
 ## Controllers
-[What controllers will we need? What will they do?]
-​
+Home Sticker View Controller
+Home Calendar View Controller
+Detail View (sticker) controller
+Detail View (calendar) controller
+Addition View Controller
+
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
-​
+Helper Functions:
+Function where it makes a new event and adds following info
+- Assignment:
+    - Name
+    - Due date
+    - Type
+    - Notes about it
+    - Urgency*
+    - Estimated time to complete*
+- Event
+    - Name
+    - Time beginning
+    - Time ending
+    - Type
+    - Notes
+
+Function that figures out how much time you have until a due date, generates timeframe for when to switch to gradually different colors, switches
+
+I know there are more things I just can't think of them
+
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- User Test Paper Prototype ----- Monday
+- Build UI ----- Tuesday
+  - Home View
+  - Addition View (Due Date)
+  - Addition View (Event)
+  - Detail View (Due Date)
+  - Detail View (Event
+- Hook buttons up to actions, test them ------ Wednesday
+- Write helper functions ------ Thursday
+- Hook up helper functions to controllers ------ Friday
 ​
 ## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
+- Debug ------ Monday
+- Hook up Google Calendar API ------ Tuesday, Wednesday
+- Make UI not look terrible ------ Thursday
+- User Test Round 2 ------ Friday
+
 ​
 ## Week 6 - Polish
-[List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
+- Adjust UI to work w user input, debug ------ Monday
+- Add non-MVP features ------ Tuesday, Wednesday
+- Readjust UI to work w non-MVP features, debug, user test ------ Thursday
+- Emergency extra time ------ Friday
 - [...]
